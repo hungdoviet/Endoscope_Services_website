@@ -550,7 +550,7 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 .highlight-card:hover {
-    border-color: rgba(14,165,233,0.3);
+    border-color: rgba(14, 165, 233, 0.35);
     box-shadow: var(--shadow-glow);
     transform: translateY(-4px);
 }
@@ -587,9 +587,9 @@ ul { list-style: none; }
     cursor: pointer;
 }
 .service-card:hover {
-    border-color: rgba(14,165,233,0.3);
+    border-color: rgba(14, 165, 233, 0.35);
     box-shadow: var(--shadow-glow);
-    transform: translateY(-6px);
+    transform: translateY(-4px);
 }
 .service-card-highlight {
     border-color: rgba(14,165,233,0.2);
@@ -673,7 +673,8 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 .process-step:hover {
-    border-color: rgba(14,165,233,0.3);
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
     transform: translateY(-4px);
 }
 .step-number {
@@ -922,6 +923,13 @@ ul { list-style: none; }
     border-radius: var(--radius-md);
     padding: 24px 28px;
     margin: 30px 0;
+    transition: var(--transition);
+}
+.info-box:hover {
+    border-color: rgba(14, 165, 233, 0.45);
+    border-left-color: var(--clr-primary);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
 }
 .info-box p { margin-bottom: 0; }
 
@@ -949,7 +957,11 @@ ul { list-style: none; }
 .two-col-grid > .content-card + .content-card {
     margin-top: 0;
 }
-.content-card:hover { border-color: rgba(14,165,233,0.25); }
+.content-card:hover {
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
+}
 .content-card h3 {
     font-size: 1rem;
     color: var(--clr-white);
@@ -1004,9 +1016,9 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 .contact-detail:hover {
-    border-color: rgba(14,165,233,0.35);
-    box-shadow: var(--shadow-sm);
-    transform: translateY(-2px);
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
 }
 .contact-detail-icon {
     display: inline-flex;
@@ -1059,8 +1071,8 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 .contact-extra-card:hover {
-    border-color: rgba(2, 132, 199, 0.35);
-    box-shadow: var(--shadow-md);
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
     transform: translateY(-4px);
 }
 .contact-extra-header {
@@ -1218,7 +1230,11 @@ ul { list-style: none; }
     text-align: center;
     transition: var(--transition);
 }
-.hiw-step:hover { border-color: rgba(14,165,233,0.3); transform: translateY(-4px); }
+.hiw-step:hover {
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
+}
 .hiw-num {
     font-size: 2rem;
     font-weight: 900;
@@ -1398,9 +1414,9 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 .why-buy-card:hover {
-    border-color: rgba(14,165,233,0.3);
-    transform: translateY(-4px);
+    border-color: rgba(14, 165, 233, 0.35);
     box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
 }
 .why-buy-icon {
     font-size: 2rem;
@@ -1448,9 +1464,9 @@ ul { list-style: none; }
     flex-direction: column;
 }
 .product-card:hover {
-    border-color: rgba(14,165,233,0.3);
-    box-shadow: var(--shadow-lg);
-    transform: translateY(-8px);
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
 }
 .product-img {
     width: 100%;
@@ -1545,8 +1561,8 @@ ul { list-style: none; }
     flex-direction: column;
 }
 .tech-step-card:hover {
-    border-color: rgba(2, 132, 199, 0.35);
-    box-shadow: var(--shadow-md);
+    border-color: rgba(14, 165, 233, 0.35);
+    box-shadow: var(--shadow-glow);
     transform: translateY(-4px);
 }
 .tech-step-header {
@@ -1669,7 +1685,7 @@ ul { list-style: none; }
 .faq-accordion-item:hover {
     border-color: rgba(14, 165, 233, 0.35);
     box-shadow: var(--shadow-glow);
-    transform: translateY(-2px);
+    transform: translateY(-4px);
 }
 
 .faq-accordion-item[open] {
