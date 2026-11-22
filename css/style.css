@@ -2,9 +2,6 @@
    ENDOSCOPE SERVICES – MAIN STYLESHEET
    =================================================== */
 
-/* ── Google Fonts ── */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-
 /* ── CSS Custom Properties ── */
 :root {
     --clr-primary:    #0284c7;
@@ -937,6 +934,13 @@ ul { list-style: none; }
     box-shadow: var(--shadow-glow);
     transform: translateY(-4px);
 }
+.info-box h3,
+.info-box h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--clr-white);
+    margin: 0 0 10px 0;
+}
 .info-box p { margin-bottom: 0; }
 
 /* ──────────────────────────────────────────────────
@@ -1072,11 +1076,12 @@ ul { list-style: none; }
     font-size: 1.3rem;
     flex-shrink: 0;
 }
+.contact-detail-text h3,
 .contact-detail-text h4 {
     font-size: 0.95rem;
     font-weight: 700;
     color: var(--clr-white);
-    margin-bottom: 4px;
+    margin: 0 0 4px 0;
 }
 .contact-detail-text p, .contact-detail-text a {
     font-size: 0.92rem;
@@ -1288,7 +1293,8 @@ ul { list-style: none; }
     background-clip: text;
     margin-bottom: 12px;
 }
-.hiw-step h4 { color: var(--clr-white); font-size: 0.95rem; margin-bottom: 8px; }
+.hiw-step h3,
+.hiw-step h4 { color: var(--clr-white); font-size: 0.95rem; margin: 0 0 8px 0; }
 .hiw-step p { font-size: 0.85rem; color: var(--clr-mid); }
 
 /* ──────────────────────────────────────────────────
