@@ -7,7 +7,9 @@
 - [Gastroscope Repair](https://endoscopeservices.com.au/gastroscope-repair): Precision repair of gastroscopes including angulation adjustment, air/water & biopsy channel replacements, and image bundle restoration.
 - [Bronchoscope Repair](https://endoscopeservices.com.au/bronchoscope-repair): Specialized flexible bronchoscope maintenance, fluid invasion leak repair, optical fiber bundle alignment, and distal end sealing.
 - [Surgical Power Tool Repair](https://endoscopeservices.com.au/surgical-power-tools): Maintenance and overhaul for pneumatic, battery, and electric surgical drills, saws, and handpieces.
-- [Specialty Flexible Endoscope Repair](https://endoscopeservices.com.au/services): Specialized repair and rebuilds for specialty flexible video scopes including Olympus CYF-VH (Cystoscope), ENF-V3 (ENT Rhynolaryngoscope), URF-V3 (Ureteroscope), as well as standard GI scopes (CF-HQ190, GIF-HQ190, PCF-H190DL).
+- [Specialty Flexible Endoscope Repair](https://endoscopeservices.com.au/specialty-endoscope-repair): Dedicated repair for flexible ureteroscopes (Olympus URF-V3), cystoscopes (CYF-VH), and ENT nasendoscopes (ENF-V3) for Australian urology and ENT clinics.
+- [Olympus Endoscope Repair Australia](https://endoscopeservices.com.au/olympus-endoscope-repair-australia): Independent OEM-alternative servicing for Olympus EVIS EXERA III (190 series), EVIS X1 (1500 series), and legacy 160/180 scopes.
+- [Technical Resource Hub & Guides](https://endoscopeservices.com.au/blog/): AS 5369:2023 printable A4 CSSD leak testing poster, Olympus 190 fluid invasion prevention guide, and OEM vs independent cost breakdown.
 - [Endoscope Repair Services Overview](https://endoscopeservices.com.au/services): Complete service catalog and preventative maintenance options.
 
 ## Sales & Trade-In
@@ -15,10 +17,13 @@
 - [Sell & Trade-In Equipment](https://endoscopeservices.com.au/sell-equipment): Sell surplus endoscopes or trade them in for repair credits.
 
 ## Client Support & Logistics
+- [About Us & Technicians](https://endoscopeservices.com.au/about): Meet Peter (Bachelor's, Monash University; 15+ years experience) and Kevin (PhD, Swinburne University of Technology; 13+ years experience) at our Noble Park, Melbourne repair facility.
 - [Loan Endoscope Program](https://endoscopeservices.com.au/loan-endoscopes): Complimentary loan scopes available to ensure zero operational downtime during repairs.
 - [Loaner Terms & Conditions](https://endoscopeservices.com.au/loaner-tc): Detailed policy regarding loaner scope dispatch and care.
 - [Warranty Policy](https://endoscopeservices.com.au/warranty): Comprehensive warranty coverage: 90 days for standard repairs, up to 8 months for major overhauls, and 8 months for certified refurbished equipment.
 - [Handling & Care Guidelines](https://endoscopeservices.com.au/handling-procedures): Guidelines for leak testing, reprocessing, and handling to extend instrument lifespan.
+- [Privacy Policy](https://endoscopeservices.com.au/privacy-policy): Australian Privacy Principles (APPs) compliance covering contact inquiries, Google Analytics, and reCAPTCHA.
+- [Terms & Conditions](https://endoscopeservices.com.au/terms): Commercial terms for diagnostic quoting, repairs, refurbished equipment sales, and warranties.
 
 ## Workshop & Contact Details
 - **Business Name**: Endoscope Services Australia

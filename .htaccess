@@ -44,7 +44,6 @@ RewriteRule ^tag/.*$ / [R=301,L,NC]
 RewriteRule ^author/.*$ / [R=301,L,NC]
 RewriteRule ^wp-json/.*$ / [R=301,L,NC]
 RewriteRule ^search/.*$ / [R=301,L,NC]
-RewriteRule ^blog/.*$ / [R=301,L,NC]
 RewriteCond %{QUERY_STRING} s=.* [NC,OR]
 RewriteCond %{QUERY_STRING} search_term_string=.* [NC]
 RewriteRule ^$ /? [L,R=301]
@@ -57,7 +56,7 @@ RewriteCond %1 !^index$ [NC]
 RewriteRule ^ https://%{HTTP_HOST}/%1 [R=301,L]
 
 # 6. Remove trailing slashes (Canonical pages explicitly, and any non-directories)
-RewriteRule ^(services|colonoscope-repair|gastroscope-repair|bronchoscope-repair|surgical-power-tools|equipment-for-sale|sell-equipment|handling-procedures|contact|loan-endoscopes|loaner-tc|warranty)/$ /$1 [R=301,L,NC]
+RewriteRule ^(services|colonoscope-repair|gastroscope-repair|bronchoscope-repair|surgical-power-tools|equipment-for-sale|sell-equipment|handling-procedures|contact|loan-endoscopes|loaner-tc|warranty|about|privacy-policy|terms|specialty-endoscope-repair|olympus-endoscope-repair-australia)/$ /$1 [R=301,L,NC]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)/$ /$1 [L,R=301]
 

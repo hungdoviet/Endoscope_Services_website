@@ -1,6 +1,6 @@
 # Endoscope Services Australia — Full Technical & Service Documentation
 
-> Endoscope Services Australia (located at 3 Barnett Grove, Noble Park, Victoria 3174, Australia) is Australia's premier independent medical equipment service facility. We specialize in the repair, overhaul, and preventative maintenance of flexible endoscopes, rigid endoscopes, and surgical power tools for healthcare facilities across Victoria, New South Wales, Queensland, South Australia, Western Australia, Tasmania, Northern Territory, and ACT.
+> Endoscope Services Australia (located at 3 Barnett Grove, Noble Park, Victoria 3174, Australia) is Australia's premier independent medical equipment service facility. We specialize in the repair, overhaul, and preventative maintenance of flexible endoscopes and surgical power tools for healthcare facilities across Victoria, New South Wales, Queensland, South Australia, Western Australia, Tasmania, Northern Territory, and ACT.
 
 ---
 
@@ -67,6 +67,8 @@ Every scope sent to our Noble Park workshop undergoes a rigorous 40-point diagno
 8. Physical outer sheath surface inspection for micro-cracks or chemical degradation.
 9. Final post-repair electrical safety & leak test before dispatch.
 
+All repairs, seal assemblies, and quality assurance checks are aligned with **AS 5369:2023** (*Reprocessing of reusable medical devices*, superseding AS/NZS 4187:2014 and AS/NZS 4815:2006), **ISO 15883-4** (Automated Endoscope Reprocessors), and **GENCA** infection control guidelines (see https://www.safetyandquality.gov.au/ and https://www.genca.org/).
+
 ---
 
 ## 5. Loaner Scope Program & Logistics
@@ -92,7 +94,7 @@ A: Yes! We maintain a comprehensive fleet of loaner flexible endoscopes (Olympus
 A: Yes. All repairs and refurbished equipment sales come with a comprehensive warranty: 90 days for standard/minor repairs, up to 8 months for major overhauls and rebuilds, and a full 8-month warranty on certified refurbished equipment sales, covering both parts and labor.
 
 ### Q: What brands of endoscopes do you repair?
-A: We repair all major flexible endoscope manufacturers, including Olympus, Pentax, and Fujifilm, as well as rigid scopes and surgical power tools from Stryker, Hall, and Synthes.
+A: We repair all major flexible endoscope manufacturers, including Olympus, Pentax, and Fujifilm, as well as surgical power tools from Stryker, Hall, and Synthes.
 
 ### Q: How can I request a quote or organize a repair pickup?
 A: You can call Peter directly at 0448 334 797 (+61 448 334 797), call Kevin at 0435 730 477 (+61 435 730 477), or email kevin@endoscopeservices.com.au / peter@endoscopeservices.com.au.
