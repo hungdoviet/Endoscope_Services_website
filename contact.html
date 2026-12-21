@@ -242,21 +242,29 @@
                                 <input type="text" id="name" name="name" required placeholder="e.g. Dr. Sarah Miller">
                             </div>
                             <div class="form-group">
-                                <label for="facility">Facility / Hospital</label>
+                                <label for="facility">Organisation / facility</label>
                                 <input type="text" id="facility" name="facility" required placeholder="e.g. Royal Melbourne Hospital">
                             </div>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required placeholder="name@hospital.com.au">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="name@hospital.com.au">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone (optional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. 0412 345 678 (in case email bounces)">
+                            </div>
                         </div>
                         <div class="form-group">
                             <label for="service">Service Needed</label>
                             <select id="service" name="service">
-                                <option>General Inquiry</option>
-                                <option>Repair Quote</option>
-                                <option>Loaner Request</option>
-                                <option>Sell Equipment</option>
+                                <option>Repair</option>
+                                <option>Maintenance</option>
+                                <option>Loan endoscope</option>
+                                <option>Buy equipment</option>
+                                <option>Sell equipment</option>
+                                <option>General enquiry</option>
                             </select>
                         </div>
                         <div class="form-group">
@@ -269,7 +277,9 @@
                             <input type="text" name="website" autocomplete="off">
                         </div>
                         <input type="hidden" name="recaptcha_response" id="recaptchaResponse">
-                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+                        <p style="font-size: 0.85rem; color: #475569; margin: 0 0 12px 0;">Tell us the make/model and what's wrong, if you know it — it helps us quote faster.</p>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send enquiry</button>
+                        <p style="font-size: 0.82rem; color: #64748b; text-align: center; margin: 12px 0 0 0;">We normally reply within one business day. See our <a href="/privacy-policy" style="color: var(--clr-primary); font-weight: 600;">Privacy Policy</a>.</p>
                     </form>
                 </div>
             </div>
@@ -281,7 +291,7 @@
                         <div class="contact-extra-icon">&#x1F552;</div>
                         <h3>Business Hours</h3>
                     </div>
-                    <p><strong>Monday – Friday:</strong> 9:00 am – 5:00 pm AEST<br>
+                    <p><strong>Monday – Friday:</strong> 9:00 am – 5:00 pm (Melbourne time)<br>
                     <strong>Weekend &amp; Public Holidays:</strong> Closed</p>
                     <p>For urgent after-hours repair enquiries, please leave a voicemail or email and we will respond on the next business day.</p>
                 </div>
