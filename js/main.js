@@ -108,7 +108,7 @@ if (contactForm) {
                         if (key !== 'website') data[key] = value;
                     });
                     
-                    fetch('https://workflow.forexdaily.ezzones.com/webhook/form-submit', {
+                    fetch('https://workflow.ezzones.com/webhook/dcb41275-d903-40e8-a241-fe1cd3d77987', {
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json'
